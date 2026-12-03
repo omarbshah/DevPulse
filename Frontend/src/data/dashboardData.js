@@ -79,8 +79,10 @@ export const dashboardData = {
     // { key: 'categories', label: 'Categories Repo', initials: 'https://www.svgrepo.com/show/448449/git-repo.svg', color: 'bg-indigo-500/0', connected: false, url: 'https://github.com', to: '/platform/categories' },
   ],
   connectLinks: [
-    { key: 'email', label: 'zehaanasgar@gmail.com', initials: 'https://images.icon-icons.com/2642/PNG/512/google_mail_gmail_logo_icon_159346.png', color: 'bg-orange-400/0', connected: false, url: 'mailto:zehaanasgar@gmail.com' },
-    { key: 'linkedin', label: 'LinkedIn', initials: 'https://static.vecteezy.com/system/resources/thumbnails/023/986/926/small/linkedin-logo-linkedin-logo-transparent-linkedin-icon-transparent-free-free-png.png', color: 'bg-blue-600/0', connected: false, url: 'https://www.linkedin.com' },
+    { key: 'email-omar', label: 'omarshah990@gmail.com', initials: 'https://images.icon-icons.com/2642/PNG/512/google_mail_gmail_logo_icon_159346.png', color: 'bg-orange-400/0', connected: false, url: 'mailto:omarshah990@gmail.com' },
+    { key: 'linkedin-omar', label: 'Omar', initials: 'https://static.vecteezy.com/system/resources/thumbnails/023/986/926/small/linkedin-logo-linkedin-logo-transparent-linkedin-icon-transparent-free-free-png.png', color: 'bg-blue-600/0', connected: false, url: 'https://www.linkedin.com/in/omar-shah-41b408317/' },
+    { key: 'email-zehaan', label: 'zehaanasgar@gmail.com', initials: 'https://images.icon-icons.com/2642/PNG/512/google_mail_gmail_logo_icon_159346.png', color: 'bg-orange-400/0', connected: false, url: 'mailto:zehaanasgar@gmail.com' },
+    { key: 'linkedin-zehaan', label: 'Zehaan', initials: 'https://static.vecteezy.com/system/resources/thumbnails/023/986/926/small/linkedin-logo-linkedin-logo-transparent-linkedin-icon-transparent-free-free-png.png', color: 'bg-blue-600/0', connected: false, url: 'https://www.linkedin.com/in/zehaanasgar/' },
   ],
 
 }

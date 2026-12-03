@@ -6,7 +6,7 @@ import PlatformStrip from './PlatformStrip'
 const tabs = [
   { id: 'problem-solving', title: 'Problem Solving Stats', to: '/' },
   { id: 'development', title: 'Development Stats', to: '/platform/github' },
-  { id: 'connect', title: 'Connect with me', to: '/platform/connect' },
+  { id: 'connect', title: 'Contact Developers', to: '/platform/connect' },
 
 ]
 
